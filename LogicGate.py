@@ -181,3 +181,6 @@ for index in range(len(input_data)):
     print(f'{input_data[index]} = {final_output[index]}')
     
 # xor처럼 선형으로 구분할 수 없는 문제를 해결하기 위해(선형 한계) 딥러닝이 등장
+
+
+# 수정했어요
